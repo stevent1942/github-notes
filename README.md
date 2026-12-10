@@ -12,3 +12,4 @@
   * Push will push from local to remote
   * Pull will receive from remote to local
     * In sum, creating your own local brahcn from Github's remote branch will allow you to edit the code on your own local device like a computer without touching the central repo. Than you can push those changes you made in that local branch into the remote branch, or take changes from the remote branch and receive it in your local branch.
+    * Combining multiple local branches will allow you and your partner to work on their own code, and share when they are done or want to
